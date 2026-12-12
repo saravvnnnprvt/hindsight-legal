@@ -32,11 +32,14 @@ Hindsight requests two Jira permissions:
 Hindsight stores no personal data in any system of its own, because it has
 no systems of its own.
 
-The only data it writes is a Jira issue property named `hindsight.meta` on
-the sample issues created by the "Load sample history" button. That
-property holds synthetic demonstration values (sample dates, a sample
-reopen count and invented names) and is stored inside your own Jira site,
-under your control. Deleting those issues deletes the property with them.
+The only data it writes is inside your own Jira site, and only when
+you click "Load sample history". That button creates clearly
+labelled sample issues, moves them through your project's statuses,
+links them to each other, and stores synthetic demonstration values
+(sample dates, a sample reopen count and invented names) in a Jira
+issue property named `hindsight.meta`. All of it stays in your Jira
+site, under your control. Deleting those issues deletes the property
+with them.
 
 Hindsight does not use any database, key-value store, object store or
 caching layer, and does not send data to any AI or language model.
